@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    # 1. 把 $[ip] 换成真实的 IP，比如 localhost 或 127.0.0.1
+    url: jdbc:mysql://localhost:3306/food_platform?useSSL=false&useUnicode=true&characterEncoding=UTF-8&serverTimezone=GMT%2b8&allowPublicKeyRetrieval=true
+    username: root
+    # 2. 这里密码是空的，如果你设置了密码，请填上
+    password:
